@@ -1,5 +1,18 @@
 # Artificial Intelligence and Control for Autonomous Driving
 
+> **팀 프로젝트 · NORA**  
+> 제주 노형동 도로를 SUMO에서 재현하고, 교차로·차선 변경·합류 등 상황에서 자율주행 정책을 학습하고 평가했습니다. 이 저장소는 수업 자료를 담은 개인 포크입니다. 팀 구현, 실행 방법, 공개 데이터는 아래에서 확인할 수 있습니다.
+
+| 자료 | 내용 |
+| --- | --- |
+| [프로젝트 페이지](https://tom020723.github.io/nora-project/) | 시뮬레이션 영상과 모델 비교 |
+| [팀 코드](https://github.com/tom020723/Artificial-Intelligence-and-Control-for-Autonomous-Driving) · [재현 가이드](https://github.com/tom020723/Artificial-Intelligence-and-Control-for-Autonomous-Driving/blob/main/docs/REPRODUCE.md) | 훈련·평가·데이터 수집 |
+| [Nohyeong-AV](https://huggingface.co/datasets/skku-av-team7/Nohyeong-AV) · [데이터 명세](https://github.com/tom020723/Artificial-Intelligence-and-Control-for-Autonomous-Driving/blob/main/docs/data_columns_submission.md) | 10,000,262개 주행 전이, 62,457개 에피소드 |
+
+**내가 맡은 일** · 신호색·정지선 거리·목표 차로의 주변 차량·행동 전후 상태·충돌 여부 등 주행 판단을 재구성할 수 있는 컬럼을 설계했습니다. 시뮬레이션에서 데이터를 수집해 Hugging Face에 공개하고, 교통량을 분배하기 위한 신호 시간 조정에 참여했습니다.
+
+---
+
 > **자율주행 인공지능 및 제어 — Course Project Materials**
 
 수업 프로젝트에 필요한 자료를 순서대로 정리합니다.
